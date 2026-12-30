@@ -4,6 +4,11 @@ How to use: copy this whole file and paste it to an AI coding agent that can
 run commands on your Windows PC. The AI must ask you for the URL and key of
 each provider before it starts.
 
+![Antigravity model menu showing free models from FreeAI and FreeLLM API](screenshots/antigravity-free-models.png)
+
+*The model menu in Antigravity after setup. The free models come from FreeAI
+and FreeLLM API.*
+
 ---
 
 ## Your job
